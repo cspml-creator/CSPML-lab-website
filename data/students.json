@@ -1,94 +1,6 @@
 {
   "phd": [
     {
-      "name": "Shruti Maralappanavar",
-      "initials": "SM",
-      "photo": "images/people/student_photos/Shruti_M.jpeg",
-      "status": "graduated",
-      "supervisor": "Prof. B N Bharath",
-      "bio": "Assistant Professor at IIIT Dharwad"
-    },
-    {
-      "name": "Sumit Sah",
-      "initials": "SS",
-      "photo": "images/people/student_photos/20230520_150315 - Sumit Sah.jpg",
-      "status": "pursuing",
-      "supervisor": "Prof. B N Bharath",
-      "bio": "Visiting research student at MBZ, Abu Dhabhi"
-    },
-    {
-      "name": "Gangadhar Karevvanavar",
-      "initials": "GK",
-      "photo": "images/people/student_photos/photo-Gangadhar - Gangadhar Karevvanavar.jpeg",
-      "status": "graduated",
-      "supervisor": "Prof. Rajshekhar V Bhat",
-      "bio": "Wireless Communications, Coding Theory"
-    },
-    {
-      "name": "Harini Grama Srinath",
-      "initials": "HGS",
-      "photo": "images/people/student_photos/Harini-233x300.jpg",
-      "status": "graduated",
-      "supervisor": "Prof. Naveen M. B.",
-      "bio": "Assistant Professor at Manipal Institute of Technology Bengaluru"
-    },
-    {
-      "name": "Jagadeeshchandra Shetty",
-      "initials": "JS",
-      "photo": "images/people/student_photos/JagadeeshchandraShetty_EE24DP002.jpg - Jagadeeshchandra Shetty.jpg",
-      "status": "pursuing",
-      "supervisor": "Prof. Naveen M. B.",
-      "bio": "Wireless Communications, NOMA"
-    },
-    {
-      "name": "Vivek Pathak",
-      "initials": "VP",
-      "photo": "images/people/student_photos/VivekPathak_EE21DP004 - Vivek Pathak.jpg",
-      "status": "graduated",
-      "supervisor": "Prof. Rahul J. Pandya",
-      "bio": "6G Networks, Resource Allocation, Deep Learning"
-    },
-    {
-      "name": "Faizan Shafi Darzi",
-      "initials": "FSD",
-      "photo": "images/people/student_photos/FAIZAN SHAFI DARZI.jpg",
-      "status": "pursuing",
-      "supervisor": "Prof. Rahul J. Pandya",
-      "bio": "Wireless Communications, Signal Processing"
-    },
-    {
-      "name": "Jagabandhu Mishra",
-      "initials": "JM",
-      "photo": "images/people/student_photos/Jagabandhu.jpeg",
-      "status": "graduated",
-      "supervisor": "Prof. S R Mahadeva Prasanna",
-      "bio": "Post Doctoral Researcher at University of Eastern Finland"
-    },
-    {
-      "name": "Chandan R.",
-      "initials": "CR",
-      "photo": "images/people/student_photos/Chandan R_EE23DP002.JPG - CHANDAN R.jpg",
-      "status": "pursuing",
-      "supervisor": "Prof. Shashaank Aswatha Mattur",
-      "bio": "Wireless Communications, Deep Learning"
-    },
-    {
-      "name": "Pranav Shadanan Deshpande",
-      "initials": "PSD",
-      "photo": "images/people/student_photos/PranavDeshpande_EE25DP004 - Pranav Shadanan Deshpande.jpg",
-      "status": "pursuing",
-      "supervisor": "Prof. Shashaank Aswatha Mattur",
-      "bio": "Machine Learning, Optimization"
-    },
-    {
-      "name": "Jinumol K. M.",
-      "initials": "JKM",
-      "photo": "images/people/student_photos/jinumol k m_ee25dp002 - Jinumol K M.jpg",
-      "status": "pursuing",
-      "supervisor": "Prof. Shashaank Aswatha Mattur",
-      "bio": "Speech Processing"
-    },
-    {
       "name": "Ajul Dinesh",
       "initials": "AD",
       "photo": "images/people/student_photos/Ajul_D.jpg",
@@ -105,12 +17,76 @@
       "bio": "Senior Engineer (Data Science) at Air India Limited"
     },
     {
-      "name": "Seema Khadirnaikar",
-      "initials": "SK",
-      "photo": "images/people/student_photos/Seema_K.jpg",
+      "name": "Tathagata Banerjee",
+      "initials": "",
+      "photo": "images/people/student_photos/Tathagata_EE26DP004.jpg",
+      "status": "pursuing",
+      "supervisor": "Prof. Ameer K Mulla",
+      "bio": "Multi-Agent Systems, Formation Control, Bilateral Teleoperation, Robot Learning"
+    },
+    {
+      "name": "Shruti Maralappanavar",
+      "initials": "SM",
+      "photo": "images/people/student_photos/Shruti_M.jpeg",
       "status": "graduated",
-      "supervisor": "Prof. S. R. M. Prasanna",
-      "bio": "Senior Engineer at Qualcomm Hyderabad"
+      "supervisor": "Prof. B N Bharath",
+      "bio": "Assistant Professor at IIIT Dharwad"
+    },
+    {
+      "name": "Sumit Sah",
+      "initials": "SS",
+      "photo": "images/people/student_photos/20230520_150315 - Sumit Sah.jpg",
+      "status": "pursuing",
+      "supervisor": "Prof. B N Bharath",
+      "bio": "Visiting research student at MBZ, Abu Dhabhi"
+    },
+    {
+      "name": "Shridhar Doddamani",
+      "initials": "",
+      "photo": "images/people/student_photos/Shridhar_EE25DP005.png",
+      "status": "pursuing",
+      "supervisor": "Prof. Gopal Krishna Kamath M.",
+      "bio": "Control system"
+    },
+    {
+      "name": "Harini Grama Srinath",
+      "initials": "HGS",
+      "photo": "images/people/student_photos/Harini-233x300.jpg",
+      "status": "graduated",
+      "supervisor": "Prof. Naveen M. B.",
+      "bio": "Assistant Professor at Manipal Institute of Technology Bengaluru"
+    },
+    {
+      "name": "Jagadeeshchandra Shetty",
+      "initials": "JS",
+      "photo": "images/people/student_photos/Jagadeeshchandra Shetty.jpg",
+      "status": "pursuing",
+      "supervisor": "Prof. Naveen M. B.",
+      "bio": "Wireless Communications, NOMA"
+    },
+    {
+      "name": "Sivaramakrishna",
+      "initials": "",
+      "photo": "images/people/student_photos/Sivaramakrishna_212021004.jpeg",
+      "status": "graduated",
+      "supervisor": "Prof. Naveen M. B.",
+      "bio": "Post-Doctoral researcher at IIT Madras"
+    },
+    {
+      "name": "Vivek Pathak",
+      "initials": "VP",
+      "photo": "images/people/student_photos/VivekPathak_EE21DP004 - Vivek Pathak.jpg",
+      "status": "graduated",
+      "supervisor": "Prof. Rahul J. Pandya",
+      "bio": "6G Networks, Resource Allocation, Deep Learning"
+    },
+    {
+      "name": "Faizan Shafi Darzi",
+      "initials": "FSD",
+      "photo": "images/people/student_photos/FAIZAN SHAFI DARZI.jpg",
+      "status": "pursuing",
+      "supervisor": "Prof. Rahul J. Pandya",
+      "bio": "Semantic Communication"
     },
     {
       "name": "Vishweshkumar Aithal",
@@ -127,6 +103,86 @@
       "status": "pursuing",
       "supervisor": "Prof. Rahul J. Pandya",
       "bio": "Semantic Communication in 6G"
+    },
+    {
+      "name": "Gangadhar Karevvanavar",
+      "initials": "GK",
+      "photo": "images/people/student_photos/photo-Gangadhar - Gangadhar Karevvanavar.jpeg",
+      "status": "graduated",
+      "supervisor": "Prof. Rajshekhar V Bhat",
+      "bio": "Wireless Communications, Coding Theory"
+    },
+    {
+      "name": "Akash Kulkarni",
+      "initials": "",
+      "photo": "images/people/student_photos/AkashKulkarni_EE24DP001.jpeg",
+      "status": "pursuing",
+      "supervisor": "Prof. Rajshekhar V. Bhat",
+      "bio": "Software Defined Radio, Wireless Communication And Application of Learning Models."
+    },
+    {
+      "name": "Harshit Tak",
+      "initials": "",
+      "photo": "images/people/student_photos/HarshitTak_EE26DP003.jpeg",
+      "status": "pursuing",
+      "supervisor": "Prof. Rajshekhar V. Bhat",
+      "bio": "Semantic Communication,, Deep Learning for Wireless Communication"
+    },
+    {
+      "name": "Jagabandhu Mishra",
+      "initials": "JM",
+      "photo": "images/people/student_photos/Jagabandhu.jpeg",
+      "status": "graduated",
+      "supervisor": "Prof. S R Mahadeva Prasanna",
+      "bio": "Post Doctoral Researcher at University of Eastern Finland"
+    },
+    {
+      "name": "Seema Khadirnaikar",
+      "initials": "SK",
+      "photo": "images/people/student_photos/Seema_K.jpg",
+      "status": "graduated",
+      "supervisor": "Prof. S. R. M. Prasanna",
+      "bio": "Senior Engineer at Qualcomm Hyderabad"
+    },
+    {
+      "name": "Lalaram Arya",
+      "initials": "",
+      "photo": "images/people/student_photos/LalaramArya_EE20DP005.jpg",
+      "status": "pursuing",
+      "supervisor": "Prof. S.R. Mahadeva Prasanna",
+      "bio": "Speech-to-speech to speech translation, Direct speech-to-speech translation, Deep Learning, Speech processing and applications"
+    },
+    {
+      "name": "Rishith Sadashiv T N",
+      "initials": "",
+      "photo": "images/people/student_photos/Rishith Sadashiv T N.jpg",
+      "status": "pursuing",
+      "supervisor": "Prof. S.R. Mahadeva Prasanna",
+      "bio": "Speech Processing"
+    },
+    {
+      "name": "Chandan R.",
+      "initials": "CR",
+      "photo": "images/people/student_photos/Chandan R_EE23DP002.JPG - CHANDAN R.jpg",
+      "status": "pursuing",
+      "supervisor": "Prof. Shashaank Aswatha Mattur",
+      "bio": "Remote Sensing"
+    },
+    {
+      "name": "Pranav Shadanan Deshpande",
+      "initials": "PSD",
+      "photo": "images/people/student_photos/PranavDeshpande_EE25DP004 - Pranav Shadanan Deshpande.jpg",
+      "status": "pursuing",
+      "supervisor": "Prof. Shashaank Aswatha Mattur",
+      "bio": "Computer Vision, Applied Machine Learning, Signal Processing"
+    },
+    {
+      "name": "Jinumol K. M.",
+      "initials": "JKM",
+      "photo": "images/people/student_photos/jinumol k m_ee25dp002 - Jinumol K M.jpg",
+      "status": "pursuing",
+      "supervisor": "Prof. Shashaank Aswatha Mattur",
+      "bio": "Communication, Signal Processing, and Machine Learning"
     }
   ],
   "ms": [
